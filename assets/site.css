@@ -1,0 +1,19 @@
+:root { --night: #1b1512; --card: #2a211c; --raised: #392e27; --cream: #f4ebdd; --dim: #b9a894; --line: #51433a; --marigold: #f2a541; --teal: #2ec4b6; --vermilion: #e4572e; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--night); color: var(--cream); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 700px; margin: 0 auto; padding: 30px 20px 64px; }
+.top { display: flex; align-items: center; gap: 14px; margin-bottom: 26px; }
+.top img { width: 58px; height: 58px; border-radius: 14px; }
+.top b { font: 700 22px "New York", Georgia, serif; }
+.top span { display: block; color: var(--dim); font-size: 14px; }
+h1 { font: 700 36px/1.1 "New York", Georgia, serif; margin: 0 0 12px; }
+h2 { font-size: 18px; margin: 0 0 6px; color: var(--marigold); }
+.lead { color: var(--dim); font-size: 18px; margin: 0 0 20px; }
+.box { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin: 12px 0; }
+.box p { margin: 0 0 10px; } .box p:last-child { margin: 0; }
+.clave { display: grid; grid-template-columns: repeat(16, 1fr); gap: 4px; margin: 6px 0 12px; }
+.clave i { height: 18px; border-radius: 4px; background: var(--raised); }
+.clave i.x { background: var(--marigold); }
+dl { margin: 0; } dt { font-weight: 700; margin-top: 14px; } dt:first-child { margin-top: 0; } dd { margin: 4px 0 0; color: var(--dim); }
+a { color: var(--marigold); font-weight: 600; }
+footer { margin-top: 28px; color: var(--dim); font-size: 14px; display: flex; gap: 18px; flex-wrap: wrap; }
